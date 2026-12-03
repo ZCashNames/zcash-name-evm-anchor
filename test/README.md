@@ -1,7 +1,7 @@
 # zNSAnchor contract tests
 
 ```bash
-cd test && npm install && npm test
+cd test && npm ci && npm test
 ```
 
 `compile.js` builds `../zNSAnchor.sol`, `../MockZNSAnchor.sol` and the test-only
